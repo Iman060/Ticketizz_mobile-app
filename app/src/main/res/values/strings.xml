@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ticketizz</string>
+
+    <!-- Content Descriptions -->
+    <string name="event_image">Image of the event</string>
+    <string name="description_close_button">Close button</string>
+    <string name="description_google_login">Log in with Google</string>
+    <string name="description_facebook_login">Log in with Facebook</string>
+    <string name="description_apple_login">Log in with Apple</string>
+    <string name="home_logo_description">Ticketiz logo</string>
+
+    <!-- Login & Register -->
+    <string name="login">Login</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="or">OR</string>
+    <string name="dont_have_an_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+    <string name="dont_have_account_register">Don\'t have an account? Register</string>
+
+    <!-- Home -->
+    <string name="home_ticket">ticket</string>
+    <string name="home_az">.az</string>
+    <string name="home_all_events">All Events</string>
+    <string name="home_football">Football</string>
+    <string name="home_basketball">Basketball</string>
+    <string name="home_music">Music</string>
+    <string name="home_theatre">Theatre</string>
+    <string name="home_sports">Sports</string>
+    <string name="discover_amazing_events">Discover amazing events near you</string>
+    <string name="total_events">Total Events</string>
+    <string name="categories">Categories</string>
+    <string name="special_offer">Special Offer!</string>
+    <string name="get_10_off">Get 10% off on your first purchase</string>
+    <string name="claim_now">Claim Now</string>
+    <string name="browse_by_category">Browse by Category</string>
+    <string name="all_events">All Events</string>
+    <string name="search_for_events">Search for events...</string>
+    <string name="notification_icon">Notifications</string>
+
+    <!-- Event Details -->
+    <string name="event_date_time">%1$s at %2$s</string>
+    <string name="event_price_format">$%.2f</string>
+    <string name="event_not_found">Event not found!</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Shopping Cart</string>
+    <string name="cart_subtitle">Review your items</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_message">Add events to your cart to get started</string>
+    <string name="cart_browse_events">Browse Events</string>
+    <string name="cart_promo_code">Promo Code</string>
+    <string name="cart_apply">Apply</string>
+    <string name="cart_subtotal">Subtotal</string>
+    <string name="cart_tax">Tax (10%)</string>
+    <string name="cart_discount">Discount</string>
+    <string name="cart_total">Total</string>
+    <string name="cart_complete_purchase">Complete Purchase</string>
+    <string name="cart_continue_shopping">Continue Shopping</string>
+    <string name="cart_logo_description">Ticketizz logo</string>
+    <string name="cart_empty_icon_description">Empty cart icon</string>
+    <string name="cart_price_default">$0.00</string>
+    <string name="cart_discount_default">-$0.00</string>
+
+    <!-- Purchased Ticket -->
+    <string name="ticket_details">Ticket Details</string>
+    <string name="ticket_information">Ticket Information</string>
+    <string name="seat_information">Seat Information</string>
+    <string name="ticket_id">Ticket ID</string>
+    <string name="purchase_date">Purchase Date</string>
+    <string name="valid_ticket">Valid Ticket</string>
+    <string name="your_qr_code">Your QR Code</string>
+    <string name="show_qr_at_entrance">Show this code at the entrance</string>
+    <string name="download_ticket">Download Ticket</string>
+    <string name="share_ticket">Share Ticket</string>
+    <string name="close_button">Close</string>
+    <string name="qr_code">QR Code</string>
+
+</resources>

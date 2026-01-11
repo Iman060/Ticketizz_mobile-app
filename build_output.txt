@@ -1,0 +1,61 @@
+﻿Starting a Gradle Daemon, 1 incompatible Daemon could not be reused, use --status for details
+.\gradlew.bat : 
+At line:1 char:1
++ .\gradlew.bat 
+:app:compileDebugKotlin 2>&1 | 
+Out-File -FilePath "buil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo          : NotSpe 
+   cified: (:String) [], RemoteExce  
+  ption
+    + FullyQualifiedErrorId : Native 
+   CommandError
+ 
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Unable to start the daemon process.
+This problem might be caused by 
+incorrect configuration of the 
+daemon.
+For example, an unrecognized jvm 
+option is used.For more details on 
+the daemon, please refer to https://d
+ocs.gradle.org/8.13/userguide/gradle_
+daemon.html in the Gradle 
+documentation.
+Process command line: C:\Program 
+Files 
+(x86)\Java\jre1.8.0_441\bin\java.exe 
+-Xmx2048m -Dfile.encoding=UTF-8 
+-Duser.country=US -Duser.language=en 
+-Duser.variant -cp C:\Users\Iman\.gra
+dle\wrapper\dists\gradle-8.13-bin\5xu
+hj0ry160q40clulazy9h7d\gradle-8.13\li
+b\gradle-daemon-main-8.13.jar -javaag
+ent:C:\Users\Iman\.gradle\wrapper\dis
+ts\gradle-8.13-bin\5xuhj0ry160q40clul
+azy9h7d\gradle-8.13\lib\agents\gradle
+-instrumentation-agent-8.13.jar org.g
+radle.launcher.daemon.bootstrap.Gradl
+eDaemon 8.13
+Please read the following process 
+output to find out more:
+-----------------------
+Error occurred during initialization 
+of VM
+Could not reserve enough space for 
+2097152KB object heap
+
+
+* Try:
+> Run with --stacktrace option to 
+get the stack trace.
+> Run with --info or --debug option 
+to get more log output.
+> Run with --scan to get full 
+insights.
+> Get more help at 
+https://help.gradle.org.

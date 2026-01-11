@@ -1,3 +1,5 @@
+![Uploading image.png…]()
+
 # Ticketizz 📱
 
 Ticketizz is a modern Android mobile application for discovering, browsing, and purchasing event tickets. The app provides users with an intuitive interface to explore various events, manage their shopping cart, and keep track of purchased tickets.
